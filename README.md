@@ -10,6 +10,7 @@ To use this library, you need zlib, get it here:
 ## Installing
 
 * **Debian/Ubuntu** `apt-get install lua-zlib`
+* **openSUSE** `zypper install lua-zlib`
 * **luarocks** `luarocks install lua-zlib`
 * **source** `make <platform>`
 
